@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Sabura Mariyam J. — Web &amp; Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Sabura Mariyam J., a web and frontend developer crafting responsive React interfaces, thoughtful UI, and AI-assisted web experiences."
+    />
+    <meta name="author" content="Sabura Mariyam J." />
+    <meta name="theme-color" content="#fbfdfb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d1217" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sabura Mariyam J. — Web &amp; Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Responsive React interfaces, thoughtful UI craft, and AI-assisted web experiences."
+    />
+    <meta property="og:image" content="/SMLOGO.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800&family=Young+Serif&display=swap"
+    />
+
+    <script>
+      // Apply the saved theme before first paint to avoid a light flash.
+      (function () {
+        try {
+          var saved =
+            localStorage.getItem("sabura-mariyam-theme") ||
+            localStorage.getItem("sabura mariyam-theme");
+          var theme =
+            saved === "dark" || saved === "light"
+              ? saved
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+          document.documentElement.classList.add(theme);
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+          document.documentElement.classList.add("light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
